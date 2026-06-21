@@ -3,108 +3,183 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Racine - Torrefacteur de specialite</title>
+    <title>Racine - Torréfacteur de Spécialité</title>
+    <!-- Google Fonts: Playfair Display pour les titres, Lato pour le texte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <a href="#" class="logo">Racine</a>
-    <nav>
-        <a href="#carte">La carte</a>
-        <a href="#torrefaction">Torrefaction</a>
-        <a href="#contact">Contact</a>
-        <a href="#contact" class="btn">Nous trouver</a>
-    </nav>
-</header>
-<section class="hero">
-    <div class="hero-text">
-        <p class="eyebrow">Cafe de specialite - torrefaction artisanale</p>
-        <h1>Du grain vert<br> a la tasse.</h1>
-        <p class="hero-lead">
-            Nous selectionnons, torrefactions et servons des cafes d'origine, en petites quantites, pour reveler le gout de chaque recolte.
-        </p>
-    <div class="hero-action">
-        <a href="#carte" class="btn btn-primary"> Voir la carte</a>
-        <a href="#contact" class="btn btn-ghost">Nous rendre visite</a>
-    </div>
-    </div>
-<div class="photo-frame">
-    <img src="images/hero.jpg" alt="Interieur du cafe racine" class="photo">
-</div>
-</section> 
-<section id="carte">
-    <p class="eyebrow">A la carte</p>
-    <h2>Simple, bien fait.</h2>
-
-    <ul class="menu-list">
-        <li><span class="item-name">Espresso</span><span class="item-price">9 000 fc</span></li>
-        <li><span class="item-name">Filtre du moment</span><span class="item-price">10 000 fc</span></li>
-        <li><span class="item-name">Cappucino</span><span class="item-price">6 000 fc</span></li>
-        <li><span class="item-name">Latte</span><span class="item-price">4000 fc</span></li>
-        <li><span class="item-name">Cold brew maision</span><span class="item-price">10000 fc</span></li>
-        <li><span class="item-name">Paquet de grains 250g</span><span class="item-price">20 000 fc</span></li>
-    </ul>
-</section>
-<section class="torrefaction" id="torrefaction">
-    <p class="eyebrow">Notre methode</p>
-    <h2>De la selection a la tasse.</h2>
-
-<div class="card-grid">
-    <article class="step-card">
-        <p class="step-tag">Selection</p>
-        <h3>Le grain vert</h3>
-        <p>Nous choisissons des lots d'origine selon la saison, en lien direct avec les producteurs.</p>
-        </article>
-
-    <article class="step-card">
-        <p class="step-tag">Torrefaction</p>
-        <h3>La cuisson</h3>
-        <p>Chaque lot est torrefie par petites quantites, pour reveler son profil aromatique propre.</p>
-    </article>
-
-    <article class="step-card">
-        <p class="step-tag">Degustation</p>
-        <h3>La tasse</h3>
-        <p>Chaque torrefaction est goutee avant d'etre service au comptori ou mise en sachet.</p>
-    </article>
-    </div>
-
-</section>
-<section class="contact" id="contact">
-    <div class="contact-text">
-        <p class="eyebrow">Nous rendre visite</p>
-        <h2>venez gouter.</h2>
-
-        <ul class="contact-info">
-            <li>Lingwala AV television N21</li>
-            <li>Du Lundi au samedi, 8h - 18h</li>
-            <li>+243 861 518 907</li>
-            <li>bavon@coffee.fr</li>
-        </ul>
-
-        <div class="photo-frame photo-frame-small">
-            <img src="images/boutique.jpg" alt="Facade du cafe Racine" class="photo">
+    <!-- 1. HEADER -->
+    <header id="accueil">
+        <div class="header-container">
+            <a href="#accueil" class="logo">Racine</a>
+            <p class="slogan">L'âme du grain, l'art de la tasse.</p>
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#histoire">Notre Histoire</a></li>
+                    <li><a href="#carte">La Carte</a></li>
+                    <li><a href="#infos">Infos Pratiques</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-    </div>
+    </header>
 
-<form class="contact-form" action="mailto:princebingubu@gmail.com" method="post" enctype="text/plain">
-    <label for="nom">Nom</label>
-    <input type="text" id="nom" name="nom" required>
-    
-    <label for="email">Email</label>
-    <input type="email" id="email" name="email" required>
+    <main>
+        <!-- Section Hero (Accueil) -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>L'Éveil des Sens</h1>
+                <p>Découvrez notre sélection de cafés de spécialité torréfiés avec passion au cœur de la ville.</p>
+                <a href="#carte" class="btn btn-primary">Découvrir la carte</a>
+            </div>
+        </section>
 
-    <label for="message">Message</label>
-    <textarea id="message" name="message" rows="4" required></textarea>
+        <!-- 2. NOTRE HISTOIRE -->
+        <section id="histoire" class="histoire">
+            <div class="container">
+                <div class="histoire-grid">
+                    <div class="histoire-text">
+                        <h2>Notre Histoire</h2>
+                        <p>Fondé sur la passion du grain parfait, Racine est né de l'ambition de redonner ses lettres de noblesse au café de spécialité. Notre torréfacteur, artisan dans l'âme, parcourt les plantations pour sélectionner les meilleures origines, toujours dans le respect des producteurs et de la terre.</p>
+                        <p>Chaque tasse que nous servons raconte une histoire : celle d'un voyage depuis les hauts plateaux verdoyants jusqu'à la chaleur réconfortante de notre café. Nous torréfions nos grains sur place, en petites quantités, pour garantir une fraîcheur et un profil aromatique inégalés.</p>
+                        <p>Poussez la porte de Racine et laissez-vous envelopper par l'arôme enivrant du café fraîchement moulu. Plus qu'un simple lieu de dégustation, c'est un espace de partage où chaque détail est pensé pour sublimer votre expérience caféinée.</p>
+                    </div>
+                    <div class="histoire-images">
+                        <img src="img/coffee_splash.jpg" alt="Grains de café en plein vol, symbolisant la fraîcheur" class="photo">
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <button type="submit" class="btn btn-primary">Envoyer le message</button>
-</form>
+        <!-- 3. LA CARTE -->
+        <section id="carte" class="carte">
+            <div class="container">
+                <h2>La Carte</h2>
+                <div class="grid-carte">
+                    <article class="carte-item">
+                        <div class="img-wrapper">
+                            <img src="img/espresso.jpg" alt="Tasse d'Espresso riche et intense">
+                        </div>
+                        <h3>Espresso</h3>
+                        <p>L'essence même du café, court, intense et surmonté d'une crema parfaite.</p>
+                        <span class="price">2.50 €</span>
+                    </article>
+                    <article class="carte-item">
+                        <div class="img-wrapper">
+                            <img src="img/filtre_moment.jpg" alt="Café filtre doux et aromatique">
+                        </div>
+                        <h3>Filtre du moment</h3>
+                        <p>Extraction douce mettant en valeur les notes subtiles de nos origines pures.</p>
+                        <span class="price">3.50 €</span>
+                    </article>
+                    <article class="carte-item">
+                        <div class="img-wrapper">
+                            <img src="img/cappucino.jpg" alt="Cappuccino onctueux">
+                        </div>
+                        <h3>Cappuccino</h3>
+                        <p>Un tiers d'espresso, un tiers de lait chaud, un tiers de mousse onctueuse.</p>
+                        <span class="price">4.00 €</span>
+                    </article>
+                    <article class="carte-item">
+                        <div class="img-wrapper">
+                            <img src="img/latte.jpg" alt="Latte art délicat">
+                        </div>
+                        <h3>Latte</h3>
+                        <p>Un espresso allongé de lait chaud pour une boisson douce et réconfortante.</p>
+                        <span class="price">4.50 €</span>
+                    </article>
+                    <article class="carte-item">
+                        <div class="img-wrapper">
+                            <img src="img/cold_brew.jpg" alt="Cold Brew rafraîchissant">
+                        </div>
+                        <h3>Cold Brew Maison</h3>
+                        <p>Infusé à froid pendant 16 heures, rafraîchissant et naturellement sucré.</p>
+                        <span class="price">5.00 €</span>
+                    </article>
+                    <article class="carte-item">
+                        <div class="img-wrapper">
+                            <img src="img/paquet_grains.jpg" alt="Paquet de grains de café torréfiés">
+                        </div>
+                        <h3>Paquet de grains (250g)</h3>
+                        <p>Emportez l'expérience Racine chez vous avec nos grains fraîchement torréfiés.</p>
+                        <span class="price">12.00 €</span>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-</section>
-<footer>
-    <a href="#" class="logo">Racine</a>
-    <p>2026 Racine - cafe de specialite, Congo kinshasa</p>
-</footer>
+        <!-- 4. INFOS PRATIQUES -->
+        <section id="infos" class="infos">
+            <div class="container">
+                <h2>Infos Pratiques</h2>
+                <div class="infos-content">
+                    <div class="info-block">
+                        <h3>Horaires d'Ouverture</h3>
+                        <ul>
+                            <li><strong>Lundi - Vendredi:</strong> 7h - 19h</li>
+                            <li><strong>Samedi:</strong> 8h - 20h</li>
+                            <li><strong>Dimanche:</strong> 9h - 18h</li>
+                        </ul>
+                    </div>
+                    <div class="info-block">
+                        <h3>Nous Trouver</h3>
+                        <p>12 Rue des Arômes, 75011 Paris</p>
+                        <p>Téléphone : <a href="tel:+33123456789">01 23 45 67 89</a></p>
+                        <p>Email : <a href="mailto:contact@racine-cafe.fr">contact@racine-cafe.fr</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- 5. CONTACT -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Contactez-nous</h2>
+                <p class="contact-intro">Une question, une réservation ou une envie de privatiser notre espace ? Écrivez-nous !</p>
+                <form action="#" method="POST" class="formulaire">
+                    <div class="form-group">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" required placeholder="Votre nom complet">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Votre adresse email">
+                    </div>
+                    <div class="form-group">
+                        <label for="sujet">Sujet</label>
+                        <input type="text" id="sujet" name="sujet" required placeholder="Le sujet de votre message">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#accueil" class="logo">Racine</a>
+                <p>12 Rue des Arômes, 75011 Paris</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram"> Instagram</a>
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Tiktok">Tiktok</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Racine - Torréfacteur de Spécialité. Tous droits réservés.</p>
+            <p>Conçu et developpé par <a href="https://github.com/TyndaM">MT Tynda</a></p>
+        </div>
+    </footer>
 </body>
 </html>
